@@ -1,4 +1,4 @@
-# Unity to Unity
+# Unity to Unity · 움직임의 규칙을 정하는 플랫폼 게임
 
 **2018 인디게임 위크엔드 · Unity 2018.2.12f1 · C#**
 
@@ -10,7 +10,7 @@
 2. [AiEditor.cs](Assets/Junghee/Scripts/AiEditor.cs)의 `GetWhatToDo`가 조건과 거리에 맞는 행동을 고릅니다. 점프라면 힘을, 대시라면 지속 시간을 함께 넘깁니다.
 3. 캐릭터는 선택된 행동을 실행합니다. 같은 장애물이 여러 프레임에 걸쳐 감지되더라도 이미 처리한 충돌체와 행동의 조합은 다시 실행하지 않습니다.
 
-이 구조는 2020년 하이톤에서 만든 [Stork Delivery의 황새 이동 코드](https://github.com/gksmfahd78/Highthon_StorkDelivery/blob/master/Assets/Donghyun/Script/MoveAi.cs)에서도 볼 수 있습니다.
+이 구조는 2020년 하이톤에서 만든 [Stork Delivery의 황새 이동 코드](https://github.com/gksmfahd78/stork-delivery/blob/master/Assets/Donghyun/Script/MoveAi.cs)에서도 볼 수 있습니다.
 
 ## 에디터에서 살펴보기
 
